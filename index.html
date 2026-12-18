@@ -1,104 +1,65 @@
-!doctype html
-!meta charset="utf-8"!!meta name="viewport" content="width=device-width,initial-scale=1"!!meta name="description" content="Ajay Raam B — AI and Data Science engineering student at BGS College of Engineering and Technology."!!meta name="theme-color" content="#10142b"!!title!Ajay Raam B | Portfolio!/title!!style!
-:root{--white:#f7f8ff;--muted:#d0d5e9;--mint:#77f0d0;--blue:#b5c4ff;--glass:rgba(255,255,255,.09);--max:1100px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font:16px/1.7 Inter,system-ui,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 12% 12%,rgba(99,119,255,.34),transparent 35%),radial-gradient(ellipse at 88% 34%,rgba(48,221,183,.2),transparent 34%),linear-gradient(135deg,#10142b,#20234a 52%,#102c3c);min-height:100vh}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;gap:20px}.brand{font-weight:900;letter-spacing:.08em}.brand span,.gradient{background:linear-gradient(100deg,var(--blue),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}.links{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.94rem}.hero{min-height:550px;padding:76px 0;display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center}h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.03;letter-spacing:-.06em;margin:0 0 24px}.lead{font-size:1.2rem;color:#e2e6f6;max-width:700px}.actions,.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;padding:12px 19px;border-radius:999px;font-weight:800}.primary{background:linear-gradient(100deg,#bac7ff,#78f0d1);color:#111a31}.secondary{background:rgba(255,255,255,.13)}.profile{padding:32px 26px;text-align:center;border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(255,255,255,.055));box-shadow:0 25px 70px #0003;backdrop-filter:blur(16px)}.avatar{width:112px;height:112px;margin:auto auto 18px;border-radius:35px;display:grid;place-items:center;font-size:2.4rem;font-weight:900;color:#15203b;background:linear-gradient(145deg,#c4ceff,#75edcf)}.profile h2{margin:0;font-size:1.6rem}.profile p{margin:4px 0;color:var(--muted)}section{padding:42px 0 48px}.heading{font-size:clamp(1.9rem,4vw,2.5rem);letter-spacing:-.04em;margin:0 0 22px}.intro{color:var(--muted);margin:-12px 0 22px}.panel,.project{padding:28px;border-radius:25px;background:var(--glass);box-shadow:0 20px 60px #0002;backdrop-filter:blur(12px)}.panel p{margin:0 0 12px;color:#e1e5f5}.panel p:last-child{margin:0}.edu{display:flex;gap:18px;align-items:flex-start}.symbol{width:54px;height:54px;flex:none;display:grid;place-items:center;border-radius:17px;background:rgba(170,190,255,.2);font-size:1.4rem}.edu h3{margin:0 0 4px}.edu p{margin:0;color:var(--muted)}.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:8px 14px;border-radius:30px;background:rgba(255,255,255,.13)}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{min-height:210px;transition:transform .2s}.project:hover{transform:translateY(-4px)}.tag{color:var(--mint);font-size:.86rem;font-weight:800}.project h3{margin:8px 0;font-size:1.22rem}.project p{margin:0;color:#d9deef}.contact-copy{color:var(--muted)}footer{text-align:center;color:var(--muted);padding:35px 0 45px}@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.links{gap:12px 17px}.hero{grid-template-columns:1fr;padding:52px 0;gap:28px}.projects{grid-template-columns:1fr}}@media print{body{background:white;color:#111}.links,.actions{display:none}.panel,.project,.profile{background:white;box-shadow:none}.panel p,.project p,.profile p,footer{color:#333}}
-!/style!!/head!!body!
-!header class="wrap nav"!
-!a class="brand" href="#home"!AJAY RAAM!span!.!/span!/a!
-!nav class="links" aria-label="Main navigation"!
-!a href="#about"!About!/a!
-!a href="#education"!Education!/a!
-!a href="#skills"!Skills!/a!
-!a href="#projects"!Projects!/a!
-!a href="#contact"!Contact!/a!
-!/nav!
-!/header!
-!main!
-!div class="wrap hero" id="home"!
-!div!
-!h1!Curious mind.!br!span class="gradient"!Practical technology.!/span!/h1!
-!p class="lead"!I'm Ajay Raam B, an AI and Data Science engineering student at BGS College of Engineering and Technology. I enjoy building practical projects and exploring how technology can solve real-world problems.!/p!
-!div class="actions"!
-!a class="btn primary" href="#projects"!Explore projects!/a!
-!a class="btn secondary" href="#contact"!Connect with me!/a!
-!button class="btn secondary" type="button" onclick="window.print()"!Save as PDF!/button!
-!/div!
-!/div!
-!aside class="profile"!
-!div class="avatar"!AR!/div!
-!h2!Ajay Raam B!/h2!
-!p!B.E. · Artificial Intelligence &amp; Data Science!/p!
-!p!BGS College of Engineering and Technology!/p!
-!p!Karnataka, India!/p!
-!/aside!
-!/div!
-!section class="wrap" id="about"!
-!h2 class="heading"!About me!/h2!
-!div class="panel"!
-!p!I am a curious and motivated engineering student with a strong interest in software development, web technologies and data science. I enjoy turning ideas into working projects and continuously improving my problem-solving skills.!/p!
-!/div!
-!/section!
-!section class="wrap" id="education"!
-!h2 class="heading"!Education!/h2!
-!div class="panel edu"!
-!div class="symbol"!🎓!/div!
-!div!
-!h3!BGS College of Engineering and Technology!/h3!
-!p!Bachelor of Engineering — Artificial Intelligence &amp; Data Science!/p!
-!/div!
-!/div!
-!/section!
-!section class="wrap" id="skills"!
-!h2 class="heading"!Technical skills!/h2!
-!p class="intro"!Technologies and tools I work with.!/p!
-!div class="panel skills"!
-!span class="skill"!HTML!/span!
-!span class="skill"!CSS!/span!
-!span class="skill"!JavaScript!/span!
-!span class="skill"!Python!/span!
-!span class="skill"!Java!/span!
-!span class="skill"!C!/span!
-!span class="skill"!SQL!/span!
-!span class="skill"!Git &amp; GitHub!/span!
-!/div!
-!/section!
-!section class="wrap" id="projects"!
-!h2 class="heading"!Selected projects!/h2!
-!p class="intro"!A few projects that reflect my learning and interests.!/p!
-!div class="projects"!
-!article class="project"!
-!div class="tag"!Sustainability · Web!/div!
-!h3!NexVolt!/h3!
-!p!A concept platform promoting sustainable energy awareness and smart usage insights.!/p!
-!/article!
-!article class="project"!
-!div class="tag"!IoT · Waste Management!/div!
-!h3!Bin It Right — Smart Waste Detector!/h3!
-!p!An IoT-enabled smart waste sorting concept designed to improve recycling accuracy.!/p!
-!/article!
-!article class="project"!
-!div class="tag"!Machine Learning · Agriculture!/div!
-!h3!Crop Recommendation System!/h3!
-!p!A machine learning system that recommends suitable crops using soil and weather data.!/p!
-!/article!
-!div class="project more"!
-!h3!More coming soon!/h3!
-!p!I am currently exploring new ideas and building more projects.!/p!
-!/div!
-!/div!
-!/section!
-!section class="wrap" id="contact"!
-!h2 class="heading"!Let's connect!/h2!
-!p!I'm always open to learning opportunities, collaborations and feedback.!/p!
-!div class="contact"!
-!a class="btn primary" href="https://www.linkedin.com/in/ajay-raam-b-aa7b8b381/" target="_blank" rel="noopener noreferrer"!LinkedIn!/a!
-!a class="btn secondary" href="https://github.com/ajayraamb-sys" target="_blank" rel="noopener noreferrer"!GitHub!/a!
-!/div!
-!/section!
-!/main!
-!footer class="wrap"!
-!p!© !span id="year"!AI!/span! Ajay Raam B. Built with HTML &amp; CSS.!/p!
-!/footer!
-!script!
-document.getElementById('year').textContent = new Date().getFullYear();
-!/script!
-!/body!!/html!
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;meta name="description" content="Ajay Raam B — Artificial Intelligence and Data Science engineering student at BGS College of Engineering and Technology. Explore projects in sustainability, smart waste management and applied technology."&gt;
+  &lt;meta name="theme-color" content="#10152d"&gt;
+  &lt;title&gt;Ajay Raam B | AI &amp; Data Science Student&lt;/title&gt;
+  &lt;style&gt;
+    :root { color-scheme: dark; --ink:#f4f6ff; --muted:#b7bfdc; --soft:#8994ba; --accent:#9b8cff; --accent2:#55d6d0; --panel:rgba(255,255,255,.075); --panel-hover:rgba(255,255,255,.115); --max:1120px; }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; min-height:100vh; color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.65; background:radial-gradient(ellipse at 12% 8%,rgba(100,85,220,.34),transparent 34rem),radial-gradient(ellipse at 88% 28%,rgba(29,180,181,.19),transparent 32rem),linear-gradient(135deg,#0b1022 0%,#171638 48%,#0c2532 100%); background-attachment:fixed; }
+    a { color:inherit;text-decoration:none; } a:focus-visible,button:focus-visible { outline:3px solid var(--accent2);outline-offset:4px; }
+    .shell { width:min(var(--max),calc(100% - 40px));margin:0 auto; }
+    header { position:sticky;top:0;z-index:10;background:rgba(11,16,34,.76);backdrop-filter:blur(18px); }
+    .nav { min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px; }
+    .brand { font-weight:800;letter-spacing:-.04em;font-size:1.12rem; } .brand span { color:var(--accent2); }
+    .nav-links { display:flex;align-items:center;gap:26px;color:var(--muted);font-size:.92rem; } .nav-links a:hover { color:var(--ink); }
+    .hero { padding:112px 0 88px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:54px; }
+    h1 { margin:0;max-width:780px;font-size:clamp(3rem,7vw,5.8rem);line-height:.99;letter-spacing:-.075em; }
+    h1 .gradient { background:linear-gradient(100deg,#b5a8ff,#69e4dc 78%);-webkit-background-clip:text;background-clip:text;color:transparent; }
+    .lead { max-width:680px;margin:28px 0 0;color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem); }
+    .actions { display:flex;flex-wrap:wrap;gap:14px;margin-top:34px; }
+    .btn { display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;font-weight:700;transition:transform .2s ease,background .2s ease; } .btn:hover { transform:translateY(-2px); }
+    .primary { color:#10152d;background:linear-gradient(100deg,#b5a8ff,#69e4dc); } .secondary { background:rgba(255,255,255,.09);color:var(--ink); }
+    .profile-card { padding:30px;border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.045));box-shadow:0 28px 90px rgba(0,0,0,.22); }
+    .monogram { width:86px;height:86px;display:grid;place-items:center;border-radius:26px;color:#11162d;font-size:1.8rem;font-weight:900;letter-spacing:-.08em;background:linear-gradient(135deg,#b5a8ff,#69e4dc); }
+    .profile-card h2 { margin:22px 0 4px;font-size:1.35rem; } .profile-card p { margin:0;color:var(--muted); }
+    .profile-meta { display:grid;gap:12px;margin-top:24px;color:var(--muted);font-size:.93rem; } .profile-meta strong { color:var(--ink);font-weight:650; }
+    section { padding:66px 0; } .section-head { max-width:720px;margin-bottom:30px; }
+    .section-head h2 { margin:0;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.055em;line-height:1.1; } .section-head p { margin:14px 0 0;color:var(--muted); }
+    .about-copy { max-width:880px;color:var(--muted);font-size:1.12rem; } .about-copy strong { color:var(--ink); }
+    .grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px; }
+    .card { padding:27px;border-radius:24px;background:var(--panel);transition:transform .2s ease,background .2s ease; } .card:hover { transform:translateY(-4px);background:var(--panel-hover); }
+    .card h3 { margin:0 0 10px;font-size:1.25rem;letter-spacing:-.025em; } .card p { margin:0;color:var(--muted); }
+    .tagline { display:inline-block;margin-top:18px;color:var(--accent2);font-size:.9rem;font-weight:700; }
+    .skills { display:flex;flex-wrap:wrap;gap:12px; } .skill { padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.09);color:#e2e6fa;font-size:.95rem; }
+    .education { display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:18px; } .education p { color:var(--muted);margin:5px 0 0; }
+    .contact-panel { padding:clamp(28px,5vw,54px);border-radius:30px;background:linear-gradient(115deg,rgba(155,140,255,.22),rgba(85,214,208,.15)); }
+    .contact-panel h2 { margin:0;font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.055em; } .contact-panel p { max-width:650px;color:var(--muted); }
+    footer { padding:34px 0 44px;color:var(--soft);font-size:.9rem; } .footer-inner { display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap; }
+    @media(max-width:760px) { .nav{min-height:68px}.nav-links{gap:14px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:82px 0 56px;gap:36px}.profile-card{max-width:460px}.grid{grid-template-columns:1fr}section{padding:48px 0} }
+    @media(max-width:460px) { .shell{width:min(100% - 28px,var(--max))}.nav-links a:nth-child(2){display:none}.hero{padding-top:66px}.profile-card,.card{padding:23px} }
+    @media print { body{background:#fff;color:#111}header,.actions,footer{display:none}.shell{width:100%}.hero,section{padding:24px 0}.profile-card,.card,.contact-panel{background:#f2f4f8;box-shadow:none;break-inside:avoid}.lead,.profile-card p,.profile-meta,.section-head p,.about-copy,.card p,.education p,.contact-panel p{color:#333}h1 .gradient{color:#333} }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;&lt; av class="shell nav" aria-label="Main navigation"&gt;&lt;a class="brand" href="#home"&gt;AJAY&lt;span&gt;.&lt;/span&gt;&lt;/a&gt;&lt;div class="nav-links"&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;a href="#projects"&gt;Projects&lt;/a&gt;&lt;a href="#skills"&gt;Skills&lt;/a&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/div&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;main id="home"&gt;
+&lt;div class="shell hero"&gt;&lt;div&gt;&lt;h1&gt;Ajay Raam B&lt;span class="gradient"&gt;.&lt;/span&gt;&lt;br&gt;&lt;span class="gradient"&gt;Building with curiosity.&lt;/span&gt;&lt;/h1&gt;&lt;p class="lead"&gt;Artificial Intelligence and Data Science engineering student at BGS College of Engineering and Technology, interested in turning practical problems into thoughtful technology solutions.&lt;/p&gt;&lt;div class="actions"&gt;&lt;a class="btn primary" href="#projects"&gt;Explore my work&lt;/a&gt;&lt;a class="btn secondary" href="https://www.linkedin.com/in/ajay-raam-b-aa7b8b381/" target="_blank" rel="noopener noreferrer"&gt;Connect on LinkedIn ↗&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;aside class="profile-card" aria-label="Profile summary"&gt;&lt;div class="monogram" aria-hidden="true"&gt;AR&lt;/div&gt;&lt;h2&gt;Ajay Raam B&lt;/h2&gt;&lt;p&gt;AI &amp; Data Science Student&lt;/p&gt;&lt;div class="profile-meta"&gt;&lt;div&gt;&lt;strong&gt;Education&lt;/strong&gt;&lt;br&gt;BGS College of Engineering and Technology&lt;/div&gt;&lt;div&gt;&lt;strong&gt;Location&lt;/strong&gt;&lt;br&gt;Greater Bengaluru Area, India&lt;/div&gt;&lt;div&gt;&lt;strong&gt;Focus&lt;/strong&gt;&lt;br&gt;Software · AI · Sustainability&lt;/div&gt;&lt;/div&gt;&lt;/aside&gt;&lt;/div&gt;
+&lt;section id="about"&gt;&lt;div class="shell"&gt;&lt;div class="section-head"&gt;&lt;h2&gt;About me&lt;/h2&gt;&lt;p&gt;Curiosity, problem-solving and continuous learning.&lt;/p&gt;&lt;/div&gt;&lt;p class="about-copy"&gt;I’m an engineering student exploring the intersection of &lt;strong&gt;software development, artificial intelligence and real-world impact&lt;/strong&gt;. I enjoy learning by building — from web-based platforms to technology concepts focused on sustainability, agriculture and financial inclusion. I’m continuing to strengthen my programming and development skills through academic work and project-based learning.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section id="projects"&gt;&lt;div class="shell"&gt;&lt;div class="section-head"&gt;&lt;h2&gt;Selected projects&lt;/h2&gt;&lt;p&gt;Project concepts and development work centred on practical challenges.&lt;/p&gt;&lt;/div&gt;&lt;div class="grid"&gt;
+&lt;article class="card"&gt;&lt;h3&gt;NexVolt&lt;/h3&gt;&lt;p&gt;A sustainable electronics repair-and-buy platform concept designed to encourage device repair, support reuse and help reduce electronic waste.&lt;/p&gt;&lt;span class="tagline"&gt;Repair First · Reduce E-Waste · Save Money&lt;/span&gt;&lt;/article&gt;
+&lt;article class="card"&gt;&lt;h3&gt;Bin It Right — Smart Waste Detector&lt;/h3&gt;&lt;p&gt;A smart waste-sorting project concept that identifies product packaging, suggests a disposal category and guides users towards more responsible waste handling.&lt;/p&gt;&lt;span class="tagline"&gt;Sustainability · Web Development&lt;/span&gt;&lt;/article&gt;
+&lt;article class="card"&gt;&lt;h3&gt;Crop Recommendation System&lt;/h3&gt;&lt;p&gt;An agriculture-focused machine learning concept that uses soil and climate inputs such as N, P, K, temperature, humidity, pH and rainfall to recommend suitable crops.&lt;/p&gt;&lt;span class="tagline"&gt;Machine Learning · Agriculture&lt;/span&gt;&lt;/article&gt;
+&lt;article class="card"&gt;&lt;h3&gt;STEADY&lt;/h3&gt;&lt;p&gt;A financial-inclusion concept exploring how verified earning and saving history could help gig workers build a more useful financial identity.&lt;/p&gt;&lt;span class="tagline"&gt;FinTech · Social Impact&lt;/span&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section id="skills"&gt;&lt;div class="shell"&gt;&lt;div class="section-head"&gt;&lt;h2&gt;Technologies I’m learning and using&lt;/h2&gt;&lt;p&gt;A snapshot of programming and development areas explored through coursework and projects.&lt;/p&gt;&lt;/div&gt;&lt;div class="skills" aria-label="Technical skills"&gt;&lt;span class="skill"&gt;Python&lt;/span&gt;&lt;span class="skill"&gt;C&lt;/span&gt;&lt;span class="skill"&gt;Java&lt;/span&gt;&lt;span class="skill"&gt;HTML&lt;/span&gt;&lt;span class="skill"&gt;CSS&lt;/span&gt;&lt;span class="skill"&gt;JavaScript&lt;/span&gt;&lt;span class="skill"&gt;React&lt;/span&gt;&lt;span class="skill"&gt;Node.js&lt;/span&gt;&lt;span class="skill"&gt;Express&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section id="education"&gt;&lt;div class="shell"&gt;&lt;div class="section-head"&gt;&lt;h2&gt;Education&lt;/h2&gt;&lt;/div&gt;&lt;div class="card education"&gt;&lt;div&gt;&lt;h3&gt;BGS College of Engineering and Technology&lt;/h3&gt;&lt;p&gt;Engineering student · Artificial Intelligence and Data Science&lt;/p&gt;&lt;/div&gt;&lt;span class="tagline"&gt;Karnataka, India&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;section id="contact"&gt;&lt;div class="shell"&gt;&lt;div class="contact-panel"&gt;&lt;h2&gt;Let’s connect and build something meaningful.&lt;/h2&gt;&lt;p&gt;Open to connecting with students, developers and people working on ideas across technology, AI and sustainability.&lt;/p&gt;&lt;div class="actions"&gt;&lt;a class="btn primary" href="https://www.linkedin.com/in/ajay-raam-b-aa7b8b381/" target="_blank" rel="noopener noreferrer"&gt;LinkedIn profile ↗&lt;/a&gt;&lt;a class="btn secondary" href="https://github.com/ajayraamb-sys" target="_blank" rel="noopener noreferrer"&gt;GitHub profile ↗&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;&lt;div class="shell footer-inner"&gt;&lt;span&gt;© &lt;span id="year"&gt;2026&lt;/span&gt; Ajay Raam B&lt;/span&gt;&lt;span&gt;Designed as a single-page portfolio · Built with HTML &amp; CSS&lt;/span&gt;&lt;/div&gt;&lt;/footer&gt;
+&lt;script&gt;document.getElementById("year").textContent = new Date().getFullYear();&lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;
